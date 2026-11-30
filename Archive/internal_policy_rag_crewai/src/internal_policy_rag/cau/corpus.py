@@ -29,7 +29,7 @@ DOCS = {doc["id"]: doc for doc in CATALOG["documents"]}
 BASE = "https://iacf.cau.ac.kr"
 COLLECTION = "cau_research_policy"
 RELEASE = hashlib.sha256(
-    MANIFEST + b"/parser-v1/" + LocalHashEmbedding().identifier.encode()
+    MANIFEST + b"/parser-v2/" + LocalHashEmbedding().identifier.encode()
 ).hexdigest()
 ARTICLE = re.compile(
     r"^제\s*(\d+)\s*조(?:\s*의\s*(\d+))?\s*[(（]([^()）]{1,110})[)）]\s*(.*)$"
@@ -47,7 +47,7 @@ TABLE_ARTICLES = {"10668": {"14", "17", "18", "24"}, "10669": {"4"}, "10676": {"
 
 
 def url(doc_id: str) -> str:
-    return f"{BASE}/bbs/file/downloadRule/{doc_id}"
+    return DOCS[doc_id].get("download_url", f"{BASE}/bbs/file/downloadRule/{doc_id}")
 
 
 def default_home() -> Path:
@@ -168,6 +168,8 @@ def read_articles(path: Path, doc: dict):
     collecting = False
     with pdfplumber.open(path) as pdf:
         for page_number, page in enumerate(pdf.pages, 1):
+            if doc.get("pages") and page_number not in doc["pages"]:
+                continue
             text = page.extract_text(x_tolerance=2, y_tolerance=3) or ""
             if not text.strip() and not appendix:
                 raise ValueError(
@@ -222,6 +224,13 @@ def read_articles(path: Path, doc: dict):
                 elif active is not None:
                     active.append((line, page_number))
             page.close()
+    if doc.get("selected_articles"):
+        # A registered supplementary source contributes only reviewed provisions.
+        # Its full PDF is still hash-verified and remains available to the reader.
+        selected = [a for a in articles if a[0] in doc["selected_articles"]]
+        if len(selected) != len(doc["selected_articles"]):
+            raise ValueError(f"{doc['title']} 등록 조문을 찾지 못했습니다.")
+        return selected
     if len(articles) != doc["articles"] or not latest or len(latest) < 2:
         raise ValueError(
             f"{doc['title']} 조문/최신 부칙 확인 실패 (본문 {len(articles)}개, 예상 {doc['articles']}개)."
@@ -251,7 +260,7 @@ def segments(lines: list[tuple[str, int]]):
 def make_records(path: Path, doc: dict):
     chunks, locations = [], {}
     for number, article, chapter, lines in read_articles(path, doc):
-        for part in segments(lines):
+        for part_index, part in enumerate(segments(lines)):
             body = "\n".join(line for line, _ in part)
             identity = f"{doc['id']}|{doc['sha256']}|{article}|{part[0][1]}|{body}"
             key = "CH-" + hashlib.blake2b(identity.encode(), digest_size=10).hexdigest()
@@ -274,6 +283,7 @@ def make_records(path: Path, doc: dict):
             locations[key] = {
                 "doc_id": doc["id"],
                 "number": number,
+                "part": part_index,
                 "page": part[0][1],
                 "end_page": part[-1][1],
                 "table": number in TABLE_ARTICLES.get(doc["id"], set()),
@@ -315,6 +325,11 @@ def sync(home: Path, pdf_dir: Path | None = None, force: bool = False) -> dict:
         listing = CatalogueLinks()
         listing.feed(read_url(CATALOG["catalogue"]).decode("utf-8"))
         for doc in DOCS.values():
+            if doc.get("catalogue_url"):
+                page = read_url(doc["catalogue_url"]).decode("utf-8")
+                if compact(doc["title"]) not in compact(page) or doc["effective"] not in page:
+                    raise ValueError(f"{doc['title']} 공식 목록의 판본을 확인해 주세요.")
+                continue
             if compact(doc["title"]) not in compact(listing.rows.get(doc["id"], "")):
                 raise ValueError(
                     f"공식 규정집의 제목 또는 링크 변경: {doc['title']}. 판본 정보를 재확인하세요."

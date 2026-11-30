@@ -177,17 +177,11 @@ async def ask(
     if not q or len(q) > 2000:
         raise ValueError("질문은 1~2,000자로 입력해 주세요.")
     reason = review_reason(q, as_of)
-    # This conservative gate is only for conclusions. The search command can
-    # still look up unfamiliar terms in the full index.
-    if not in_scope(q):
-        return _result(
-            "REVIEW",
-            mode,
-            reason
-            or "수록된 중앙대 연구규정에서 질문을 특정하기 어렵습니다. 과제·비목·절차나 규정명을 입력해 주세요.",
-        )
     hits = engine.search_policy(q, top_k=8)
-    if not hits or hits[0].relevance_score < 0.30:
+    # Retrieve before deciding whether a question has usable evidence. Unknown
+    # vocabulary alone must not prevent a matching provision from being shown.
+    threshold = 0.30 if in_scope(q) else 0.38
+    if not hits or hits[0].relevance_score < threshold:
         return _result(
             "REVIEW", mode, reason or "질문을 직접 뒷받침하는 조항을 찾지 못했습니다."
         )
@@ -227,7 +221,15 @@ async def ask(
                 "REVIEW", mode, "두 자료의 보관 기준을 모두 찾지 못했습니다.", citations
             )
     if not crew:
-        return _result("EXCERPT", mode, highlights(primary["text"]), citations)
+        complete = engine.article_citations(primary["evidence_id"])
+        complete.extend(engine.referenced_citations(primary))
+        claims = [
+            {"claim": highlights(c["text"]), "evidence_ids": [c["evidence_id"]]}
+            for c in complete
+        ]
+        complete_ids = {c["evidence_id"] for c in complete}
+        sources = complete + [c for c in citations if c["evidence_id"] not in complete_ids]
+        return _result("EXCERPT", mode, "\n\n".join(c["claim"] for c in claims), sources, claims=claims)
     if runtime is None:
         runtime = ResearchCrew.from_environment(engine, start_path=Path.cwd())
     system = InternalPolicyRAGSystem(engine=engine, runtime=runtime)

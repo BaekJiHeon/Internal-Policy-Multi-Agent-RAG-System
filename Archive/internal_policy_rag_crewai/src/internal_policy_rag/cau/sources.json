@@ -184,6 +184,36 @@
       "effective": "2008-07-01",
       "articles": 9,
       "sha256": "b14c5b0035daa2c4936ce0a602ee0ba41ad64d035041a29877c32919ee7618bb"
+    },
+    {
+      "id": "cau-charter",
+      "title": "학교법인 중앙대학교 정관",
+      "domain": "기관운영·보안",
+      "department": "중앙대학교",
+      "effective": "2026-04-30",
+      "sha256": "eea96555ce18b6b0a494cffa11ac4ae28c646c746e61131d5b650aa924f3085b",
+      "articles": 1,
+      "pages": [
+        4
+      ],
+      "selected_articles": [
+        "12"
+      ],
+      "download_url": "https://www.cau.ac.kr/ajaxFile/FR_SVC/CampusRulePDFDownload2.do?FILE_PATH=%2FCAU%2F911%2F0001%2F20260430%2F&FILE_NM=1-1+%ED%95%99%EA%B5%90%EB%B2%95%EC%9D%B8+%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EA%B4%80%2820260430%29.pdf",
+      "catalogue_url": "https://www.cau.ac.kr/cms/FR_CON/RulesDetailView.do?MENU_ID=30&RULES_NO=0001"
+    }
+  ],
+  "references": [
+    {
+      "from": [
+        "10661",
+        "16"
+      ],
+      "to": [
+        "cau-charter",
+        "12"
+      ],
+      "reason": "산학협력단 정관의 대학 회계연도 준용에 대한 날짜 근거"
     }
   ]
 }
