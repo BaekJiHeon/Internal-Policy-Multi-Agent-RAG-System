@@ -34,6 +34,7 @@ from .prompts import (
 )
 from .rag import PolicySearchEngine, build_policy_search_tool
 from .routing import (
+    SPECIALIST_DOCUMENT_NAMES,
     SPECIALIST_SCOPES,
     filter_retrieval_for_specialist,
     infer_specialist_domains,
@@ -78,6 +79,10 @@ def _extract_json(raw: str) -> dict[str, Any]:
 
 class CrewAIRuntime:
     """예제 노트북과 같은 OpenAI/CrewAI 초기화 방식을 캡슐화한다."""
+
+    specialist_scopes = SPECIALIST_SCOPES
+    specialist_documents = SPECIALIST_DOCUMENT_NAMES
+    policy_instructions = ""
 
     def __init__(
         self,
@@ -131,38 +136,15 @@ class CrewAIRuntime:
             verbose=verbose,
         )
         self.specialists: dict[SpecialistDomain, Any] = {
-            "인사·복무": Agent(
-                role="인사·복무 전문 Agent",
-                goal="취업규칙과 복무규정을 상위·공통 기준으로 교차 검토한다.",
-                backstory=COMMON_RULES + "\n" + SPECIALIST_SCOPES["인사·복무"],
+            domain: Agent(
+                role=f"{domain} 전문 Agent",
+                goal=scope,
+                backstory=COMMON_RULES + "\n" + scope,
                 llm=self.llm,
                 allow_delegation=False,
                 verbose=verbose,
-            ),
-            "휴가": Agent(
-                role="휴가 전문 Agent",
-                goal="병가·연차·특별휴가의 대상, 일수, 증빙, 승인과 예외를 검토한다.",
-                backstory=COMMON_RULES + "\n" + SPECIALIST_SCOPES["휴가"],
-                llm=self.llm,
-                allow_delegation=False,
-                verbose=verbose,
-            ),
-            "시간외근무": Agent(
-                role="시간외근무 전문 Agent",
-                goal="시간외근무의 허가, 시간 계산, 한도, 보상과 참조 규정을 검토한다.",
-                backstory=COMMON_RULES + "\n" + SPECIALIST_SCOPES["시간외근무"],
-                llm=self.llm,
-                allow_delegation=False,
-                verbose=verbose,
-            ),
-            "출장·여비": Agent(
-                role="출장·여비 전문 Agent",
-                goal="출장 승인과 국내외 여비·교통·숙박·식비·정산 기준을 검토한다.",
-                backstory=COMMON_RULES + "\n" + SPECIALIST_SCOPES["출장·여비"],
-                llm=self.llm,
-                allow_delegation=False,
-                verbose=verbose,
-            ),
+            )
+            for domain, scope in self.specialist_scopes.items()
         }
         self.decision_maker = Agent(
             role="통합 규정 적용 및 판단 Agent",
@@ -274,7 +256,7 @@ class CrewAIRuntime:
         from crewai import Crew, Process, Task
 
         task = Task(
-            description=description,
+            description="\n".join(filter(None, (self.policy_instructions, description))),
             expected_output=expected_output,
             agent=agent,
             output_pydantic=output_model,
@@ -299,13 +281,20 @@ class CrewAIRuntime:
         return self._to_model(result, output_model)
 
     async def analyze(self, question: str) -> QueryPlan:
-        return await self._run_task(
+        plan = await self._run_task(
             agent=self.query_analyzer,
             description=QUERY_ANALYSIS_DESCRIPTION,
             expected_output=QUERY_ANALYSIS_EXPECTED,
             output_model=QueryPlan,
-            inputs={"question": question},
+            inputs={
+                "question": question,
+                "available_domains": ", ".join(self.specialist_scopes),
+            },
         )
+        selected = [
+            domain for domain in plan.specialist_domains if domain in self.specialist_scopes
+        ]
+        return plan.model_copy(update={"specialist_domains": selected})
 
     async def retrieve(self, plan: QueryPlan) -> RetrievalResult:
         # Agent가 ReAct 방식으로 실제 도구를 호출하도록 실행한다.
@@ -357,7 +346,7 @@ class CrewAIRuntime:
         retrieval: RetrievalResult,
     ) -> SpecialistAdvice:
         scoped_retrieval = filter_retrieval_for_specialist(
-            retrieval, specialist
+            retrieval, specialist, self.specialist_documents
         )
         advice = await self._run_task(
             agent=self.specialists[specialist],
@@ -366,7 +355,7 @@ class CrewAIRuntime:
             output_model=SpecialistAdvice,
             inputs={
                 "specialist_domain": specialist,
-                "specialist_scope": SPECIALIST_SCOPES[specialist],
+                "specialist_scope": self.specialist_scopes[specialist],
                 "question": question,
                 "query_plan_json": plan.model_dump_json(indent=2),
                 "specialist_retrieval_json": scoped_retrieval.model_dump_json(
@@ -385,7 +374,9 @@ class CrewAIRuntime:
         plan: QueryPlan,
         retrieval: RetrievalResult,
     ) -> list[SpecialistAdvice]:
-        specialists = infer_specialist_domains(plan)[:2]
+        specialists = [
+            domain for domain in infer_specialist_domains(plan) if domain in self.specialist_scopes
+        ][:2]
         if not specialists:
             return []
         return list(

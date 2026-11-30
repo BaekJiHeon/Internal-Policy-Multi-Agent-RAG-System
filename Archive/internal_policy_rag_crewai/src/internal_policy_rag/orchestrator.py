@@ -308,6 +308,7 @@ class InternalPolicyRAGSystem:
         policy_dir: str | Path = DEFAULT_POLICY_DIR,
         user_context: dict[str, str] | None = None,
         runtime: RuntimeProtocol | None = None,
+        engine: PolicySearchEngine | None = None,
         vector_db_dir: str | Path = DEFAULT_VECTOR_DB_DIR,
         force_reindex: bool = False,
         progress_callback: ProgressCallback | None = None,
@@ -329,7 +330,7 @@ class InternalPolicyRAGSystem:
             "규정 문서와 Vector DB 상태를 확인하고 있습니다.\n"
             "변경된 문서가 있으면 검색 인덱스에 반영합니다.",
         )
-        self.engine = PolicySearchEngine.from_directory(
+        self.engine = engine or PolicySearchEngine.from_directory(
             policy_dir,
             persist_directory=vector_db_dir,
             force_reindex=force_reindex,

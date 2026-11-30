@@ -1,5 +1,7 @@
 # Internal Policy Multi-Agent RAG System
 
+**중앙대학교 산학협력단 연구규정 RAG** · 공식 규정 20종에서 조항과 PDF 쪽을 찾는 로컬 웹 화면과 CLI입니다. [설치·실행 및 검증 결과](./CAU_RESEARCH_RAG.md)
+
 > **근거 없으면 침묵한다.**  
 > 사내 규정 원문을 검색하고, 분야별 CrewAI Agent가 판단과 근거를 교차 검증하는
 > Multi-Agent 기반 RAG 시스템입니다.

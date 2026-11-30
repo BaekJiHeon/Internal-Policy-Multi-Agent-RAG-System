@@ -1,0 +1,189 @@
+{
+  "edition": "2026-11-30",
+  "catalogue": "https://iacf.cau.ac.kr/service/rule",
+  "documents": [
+    {
+      "id": "10667",
+      "title": "외부연구비 관리규정",
+      "domain": "연구계약·집행",
+      "department": "산학기획팀",
+      "effective": "2024-07-31",
+      "articles": 18,
+      "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86"
+    },
+    {
+      "id": "10668",
+      "title": "외부연구비 관리규정 시행세칙",
+      "domain": "연구계약·집행",
+      "department": "연구관리팀",
+      "effective": "2026-10-22",
+      "articles": 29,
+      "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3"
+    },
+    {
+      "id": "10670",
+      "title": "국가연구개발사업 지원에 관한 내규",
+      "domain": "연구계약·집행",
+      "department": "연구관리팀",
+      "effective": "2024-08-12",
+      "articles": 9,
+      "sha256": "7304b44c5dde820f101539261e0740444511c3c522b7ea9e47d612020717584e"
+    },
+    {
+      "id": "10671",
+      "title": "산학협력단 산업자문 운영에 관한 내규",
+      "domain": "연구계약·집행",
+      "department": "연구관리팀",
+      "effective": "2013-01-01",
+      "articles": 9,
+      "sha256": "07b6ab05540b066dfe332fdf798b6f7bfe627e197697ff4e7788a73a868829f8"
+    },
+    {
+      "id": "10663",
+      "title": "산학협력단 구매자산관리규정",
+      "domain": "구매·검수",
+      "department": "경영지원팀",
+      "effective": "2026-10-22",
+      "articles": 34,
+      "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521"
+    },
+    {
+      "id": "10664",
+      "title": "산학협력단 검수업무처리내규",
+      "domain": "구매·검수",
+      "department": "산학감사팀",
+      "effective": "2026-09-08",
+      "articles": 10,
+      "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7"
+    },
+    {
+      "id": "10673",
+      "title": "학생연구자 지원규정",
+      "domain": "학생·연구인력",
+      "department": "연구관리팀",
+      "effective": "2025-09-26",
+      "articles": 31,
+      "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba"
+    },
+    {
+      "id": "10666",
+      "title": "산학협력단 연구원 임용 규정",
+      "domain": "학생·연구인력",
+      "department": "경영지원팀",
+      "effective": "2026-10-22",
+      "articles": 15,
+      "sha256": "7d53444c0fcbb2e7709d8d014e963d7d478b981b8eeba89941936b8ecadb6c12",
+      "application_note": "제5조제4항 단서 및 별표 1은 2026-11-01 시행. 2026-09-08 개정 별표 1의 적용일은 2026-09-01. 최신 부칙 제1조·제2조 참조."
+    },
+    {
+      "id": "10669",
+      "title": "연구간접비의 징수 및 관리에 관한 시행세칙",
+      "domain": "간접비·감사",
+      "department": "산학기획팀",
+      "effective": "2024-08-12",
+      "articles": 14,
+      "sha256": "ea6db4f1063124f3054c34bab839e69dc9ea098b70b43e960bbcdc9b8b8c064f"
+    },
+    {
+      "id": "10672",
+      "title": "산학협력단 감사 규정",
+      "domain": "간접비·감사",
+      "department": "산학감사팀",
+      "effective": "2026-04-30",
+      "articles": 33,
+      "sha256": "1204268ff18c47f0c05e812461593a7c8f2282459966770a8288d213fe7db3e0"
+    },
+    {
+      "id": "10680",
+      "title": "연구간접비 적립금 관리운영 지침",
+      "domain": "간접비·감사",
+      "department": "산학기획팀",
+      "effective": "2025-09-26",
+      "articles": 8,
+      "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664"
+    },
+    {
+      "id": "10678",
+      "title": "연구개발사업연구노트 관리지침",
+      "domain": "연구기록·성과",
+      "department": "산학협력단",
+      "effective": "2008-07-01",
+      "articles": 11,
+      "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c"
+    },
+    {
+      "id": "10674",
+      "title": "직무발명 규정",
+      "domain": "연구기록·성과",
+      "department": "기술사업화팀",
+      "effective": "2025-10-02",
+      "articles": 29,
+      "sha256": "b62d497078bef45d41eba49885006d4946ee957eda5305fd27f4fbc2740350bd"
+    },
+    {
+      "id": "10675",
+      "title": "지식재산권 관리에 관한 시행세칙",
+      "domain": "연구기록·성과",
+      "department": "기술사업화팀",
+      "effective": "2026-01-26",
+      "articles": 12,
+      "sha256": "bc3dae535c491310e1c18f6ff13fd6ca094a22dcc92df3e7d26330180ff4408f"
+    },
+    {
+      "id": "10676",
+      "title": "기술실시계약 및 기술료 수입사용에 관한 시행세칙",
+      "domain": "연구기록·성과",
+      "department": "기술사업화팀",
+      "effective": "2026-03-23",
+      "articles": 17,
+      "sha256": "1d27f514e949bb30b782fa441b974b4b81070ea03316c88ebfdbd6e86107d5c3",
+      "application_note": "2026-03-23 시행 이후에 체결되는 계약부터 적용. 최신 부칙 제2조 참조."
+    },
+    {
+      "id": "10661",
+      "title": "산학협력단 법인정관",
+      "domain": "기관운영·보안",
+      "department": "산학기획팀",
+      "effective": "2025-03-10",
+      "articles": 22,
+      "sha256": "5678a0400a0c39e96105284385867c83819230896503bcb54756a55c75bfeaa4"
+    },
+    {
+      "id": "10662",
+      "title": "산학협력단 운영규정",
+      "domain": "기관운영·보안",
+      "department": "산학기획팀",
+      "effective": "2025-08-18",
+      "articles": 26,
+      "sha256": "6a8c2be6315cafc9351ca739b4370c0f0ed142d9ca745834efe2a1e94c71587d"
+    },
+    {
+      "id": "10665",
+      "title": "산학협력단 전산정보업무 운영규정",
+      "domain": "기관운영·보안",
+      "department": "경영지원팀",
+      "effective": "2024-08-12",
+      "articles": 12,
+      "sha256": "bc343709e88bfb4494fe60034a8cfa5288cbb16b3edfd9a81c50c86cc9d31dad"
+    },
+    {
+      "id": "10677",
+      "title": "교수창업 규정",
+      "domain": "연구기록·성과",
+      "department": "기술사업화팀",
+      "effective": "2024-10-30",
+      "articles": 19,
+      "sha256": "6d755cbdb9e64d1c1adf74cd10344ec7b18d275186be43384c6632e3ff61a8ed",
+      "application_note": "제3조제4항 개정사항은 신규 창업교수 및 교수창업기업부터 적용. 최신 부칙 제2조 참조."
+    },
+    {
+      "id": "10679",
+      "title": "연구개발사업 보안관리 지침",
+      "domain": "기관운영·보안",
+      "department": "산학협력단",
+      "effective": "2008-07-01",
+      "articles": 9,
+      "sha256": "b14c5b0035daa2c4936ce0a602ee0ba41ad64d035041a29877c32919ee7618bb"
+    }
+  ]
+}

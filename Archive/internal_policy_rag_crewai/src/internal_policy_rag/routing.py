@@ -94,8 +94,9 @@ def infer_specialist_domains(plan: QueryPlan) -> list[SpecialistDomain]:
 def filter_retrieval_for_specialist(
     retrieval: RetrievalResult,
     specialist: SpecialistDomain,
+    document_names: dict[SpecialistDomain, tuple[str, ...]] | None = None,
 ) -> RetrievalResult:
-    allowed_names = SPECIALIST_DOCUMENT_NAMES[specialist]
+    allowed_names = (document_names or SPECIALIST_DOCUMENT_NAMES)[specialist]
     evidence = [
         item for item in retrieval.evidence if item.document_name in allowed_names
     ][:10]

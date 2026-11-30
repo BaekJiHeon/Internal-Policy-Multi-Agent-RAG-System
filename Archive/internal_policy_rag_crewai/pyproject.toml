@@ -23,6 +23,7 @@ test = ["pytest>=8.0"]
 
 [project.scripts]
 policy-rag = "internal_policy_rag.cli:main"
+cau-rag = "internal_policy_rag.cau.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -30,3 +31,6 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+"internal_policy_rag.cau" = ["sources.json", "search.html"]
