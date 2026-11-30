@@ -52,7 +52,7 @@ def make_server(engine, home, port=8765, crew=False):
                         ],
                     },
                 )
-            elif match := re.fullmatch(r"/pdf/(\d+)\.pdf", path):
+            elif match := re.fullmatch(r"/pdf/([a-zA-Z0-9_-]+)\.pdf", path):
                 doc = DOCS.get(match[1])
                 if doc and pdf_path(home, doc).is_file():
                     self.reply(200, "application/pdf", pdf_path(home, doc).read_bytes())

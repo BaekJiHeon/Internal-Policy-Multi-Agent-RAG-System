@@ -1,0 +1,2279 @@
+{
+  "mode": "extractive",
+  "rubric": "All predeclared required facts in visible answer; exact normalized substrings, with full outputs retained for review.",
+  "total": 50,
+  "hit1": 49,
+  "answer_pass": 50,
+  "cases": [
+    {
+      "id": 1,
+      "q": "교수 개인 명의로 외부 연구계약을 체결할 수 있나요?",
+      "doc": "10667",
+      "article": "5",
+      "group": "existing",
+      "required": [
+        "산학협력단장명의",
+        "개인명의",
+        "계약할수없"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 모든 연구계약은 산학협력단을 통해 산학협력단장 명의로 체결 함을 원칙으로 하며, 교직원 등의 개인명의 또는 타기관(교내 연구소, 학회 등)장 의 명의로 계약할 수 없다. 다만, 연구비지원기관의 요청이 있는 경우 예외적으로 총장 명의로 계약을 체결할 수 있다.\n② 제1항의 규정에도 불구하고 본교 교직원 등이 개인명의 또는 타기관(교내 연 구소, 학회 등)장의 명의로 직접 연구계약을 체결하였거나 연구비를 수령한 경우 에는, 즉시 산학협력단에 신고하고, 수령한 외부연구비는 산학협력단 연구비 관리 계좌로 입금하여야 한다.\n③ 연구책임자가 제2항의 의무를 이행하지 않았을 경우에는 대학에서 지원하고 있는 학술지 게재장려금, 국내외 학술회의 참가 지원, 국제학술지 게재 논문 교열 지원, 연구조교 지원 등 교내 각종 연구지원사업에서 3년간 제외되며, 교원업적 평가 시 인정받을 수 없다. 또한, 고의적으로 제2항의 의무를 이행하지 않았다고 판단될 경우에 총장은 징계위원회에 회부하거나 제재를 할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "5",
+          "evidence_id": "EV-268708337ED2D04B7D2D",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=1"
+        },
+        {
+          "doc_id": "10668",
+          "number": "9",
+          "evidence_id": "EV-8424886F6B9DFE02EFD7",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=5"
+        },
+        {
+          "doc_id": "10667",
+          "number": "1",
+          "evidence_id": "EV-33527E93023074B596D2",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 2,
+      "q": "연구계획을 바꾸려면 무엇을 적어 어디에 제출해야 하나요?",
+      "doc": "10667",
+      "article": "6",
+      "group": "existing",
+      "required": [
+        "변경내용",
+        "변경사유",
+        "산학협력단",
+        "승인"
+      ],
+      "status": "EXCERPT",
+      "answer": "연구책임자가 연구수행 중 연구계획을 변경할 필요가 있는 경우에는 변경내용과 변경사유를 명기한 연구계획변경신청서를 산학협력단에 제 출하여 승인을 얻어야 한다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "6",
+          "evidence_id": "EV-D2791787DBE6F29715F8",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "7",
+          "evidence_id": "EV-98EBA8BE42934D44A6EF",
+          "page": 3,
+          "end_page": 4,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=3"
+        },
+        {
+          "doc_id": "10668",
+          "number": "22",
+          "evidence_id": "EV-8D8F3B1EDCA2845422BA",
+          "page": 24,
+          "end_page": 25,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=24"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 3,
+      "q": "연구비 집행 증빙서류는 과제 종료 후 몇 년 동안 보관하나요?",
+      "doc": "10668",
+      "article": "28",
+      "group": "existing",
+      "required": [
+        "최종연구종료일",
+        "5년"
+      ],
+      "status": "EXCERPT",
+      "answer": "연구비 집행의 증빙은 객관적인 증빙서류로 하며, 최종 연구종료일로부 터 5년간 보존함을 원칙으로 한다. <개정 2019.10.7.>",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "28",
+          "evidence_id": "EV-0880EF61B9E2DDF30989",
+          "page": 28,
+          "end_page": 28,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=28"
+        },
+        {
+          "doc_id": "10668",
+          "number": "18",
+          "evidence_id": "EV-B9B974E2EDC3ACA52ED8",
+          "page": 23,
+          "end_page": 23,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=23"
+        },
+        {
+          "doc_id": "10667",
+          "number": "8",
+          "evidence_id": "EV-08DD94CEE7AEC530B422",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 4,
+      "q": "정부 지원기관의 관리지침과 교내 시행세칙 중 무엇이 우선인가요?",
+      "doc": "10668",
+      "article": "2",
+      "group": "existing",
+      "required": [
+        "정부부처",
+        "우선"
+      ],
+      "status": "EXCERPT",
+      "answer": "｢국가연구개발혁신법｣(이하 “혁신법”이라 한다), ｢학술진흥법 시 행령｣ 등 연구비지원기관(정부부처 및 산하기관 사업에 한정)의 관리지침이 있는 경우 는 이 세칙에 우선하여 적용한다. <개정 2022.12.2., 2026.6.29.>",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "2",
+          "evidence_id": "EV-0995EFCD983D0594A20C",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=1"
+        },
+        {
+          "doc_id": "10680",
+          "number": "2",
+          "evidence_id": "EV-E8487C6D7720FA109CFD",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=1"
+        },
+        {
+          "doc_id": "10668",
+          "number": "5",
+          "evidence_id": "EV-9D6534B0587B1D78BBD7",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 5,
+      "q": "연구비가 아직 입금되지 않았을 때 예산을 선배정할 수 있나요?",
+      "doc": "10667",
+      "article": "10",
+      "also": [
+        [
+          "10668",
+          "12"
+        ]
+      ],
+      "group": "existing",
+      "required": [
+        "1개월",
+        "30%",
+        "내부승인"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 지원기관의 연구비 입금 지연(1개월 이상)으로 인해 직접비 예산 미집행으로 연구수행이 이루어지지 않을 경우 관리기관장은 예산을 선배정 할 수 있다.\n② 적용대상 연구과제는 본교가 주관(공동, 위탁 과제포함)연구기관으로 정부부처 및 산 하기관에서 지원하는 국가연구개발사업 및 연구용역사업(산업체 등 제외)에 한하며, 지 원예산은 직접비 중 연구수당, 교원인건비, 위탁연구개발비, 국제공동연구개발비, 연구 혁신비를 제외한 연구에 필요한 예산으로 한다. <개정 2022.12.2., 2026.6.29.>\n③ 지원규모는 연구비 중 직접비의 최대 30%까지 지원하는 것으로 하고, 연구관리자는 연구비 예산선배정 신청서에 연구책임자의 시급을 요하는 사유 및 근거를 첨부하여 내 부 승인을 득한 후 지원하도록 한다. 단, 지원기관(산업체 포함)의 요청 등이 있는 경우 는 협의를 통하여 예외로 한다. <개정 2022.12.2., 2025.2.11.>\n④ 연구관리자는 지원기관으로부터 연구비가 입금되는 즉시 예산 선배정 정산을 완료해 야하며, 회계연도말 지원확정 연구과제 중 1차분 연구비가 3월 이후에 입금되는 경우, 회계결산상의 재정손실을 방지하기 위하여 연구비 예산 선배정을 1~2월 중에는 하지 않는 것을 원칙으로 한다. 다만, 연구과제의 성격 상 불가피한 경우에 한하여 관리기관 장이 인정하는 최소한의 범위 내에서 예산 선배정을 할 수 있다.\n⑤ 연구비 예산을 선배정 받아 집행한 후, 연구책임자의 귀책사유로 인해 지원기관으로 부터 해당 연구과제(계약)가 취소(파기)되거나 연구비가 입금되지 않아 재정손실이 발생 하는 경우에는 연구책임자가 변제의 책임을 진다.",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "12",
+          "evidence_id": "EV-6C2EE7F850BC464BEFAC",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=6"
+        },
+        {
+          "doc_id": "10667",
+          "number": "10",
+          "evidence_id": "EV-ABE72D8DA07140E3CF99",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "11",
+          "evidence_id": "EV-88606007B5D6F1E65AEB",
+          "page": 5,
+          "end_page": 6,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=5"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 6,
+      "q": "연구장비를 살 때 단가와 단일구매총액 중 어느 기준으로 중앙구매하나요?",
+      "doc": "10663",
+      "article": "6",
+      "group": "existing",
+      "required": [
+        "100만원",
+        "500만원"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 산학협력단장은 다음 각 호에 해당하는 경우 중앙구매함을 원칙 으로 한다. <개정 2026.06.29.>\n1. 단가 100만원 이상 또는 단가 100만원 미만이면서 단일구매총액 기준 500만원 이상 의 기계기구, 집기비품, 기타무형자산(영구사용 소프트웨어), 중고장비 (답례용 현금성 자산 제외) <개정 2026.10.22.>\n2. 단일구매총액 기준 300만원 이상의 연구재료 및 시약, 소모품\n3. 단일구매총액 기준 2,200만원 초과의 용역, 시설공사, 임차(소프트웨어, 연구장비, 공 간사용료, 학술 전자자료 등), 외부제작 시제품 <개정 2026.06.29., 2026.10.22.>\n② <삭제 2026.04.30.>\n[본조 전문 신설 2022.05.12.]",
+      "citations": [
+        {
+          "doc_id": "10663",
+          "number": "6",
+          "evidence_id": "EV-21A9C4C144C77A1146B0",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=2"
+        },
+        {
+          "doc_id": "10663",
+          "number": "17",
+          "evidence_id": "EV-6F631F1CD290CB1154DF",
+          "page": 7,
+          "end_page": 8,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=7"
+        },
+        {
+          "doc_id": "10663",
+          "number": "26",
+          "evidence_id": "EV-A5BB996AF24F06B2D9EB",
+          "page": 10,
+          "end_page": 10,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=10"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 7,
+      "q": "중앙구매 요청 시 제출할 서류와 사전승인 절차를 알려주세요.",
+      "doc": "10663",
+      "article": "7",
+      "group": "existing",
+      "required": [
+        "견적서",
+        "구매요청"
+      ],
+      "status": "EXCERPT",
+      "answer": "① <삭제 2022.04.02.>\n② <삭제 2022.04.02.>\n③ <삭제 2013.12.10.>\n④ <삭제 2022.04.02.>\n⑤ <삭제 2022.04.02.>\n⑥ 구매요구자는 중앙구매 기준에 해당하는 구매 신청 시 다음 각 호의 서류를 구비하 여 통합연구관리시스템(이하 “시스템”이라 한다)을 통하여 구매요청을 하여야 한다. 단, 사업비를 재원으로 하는 경우 구매요구자는 요청한 구매 물품(장비)이 활용될 사업 규정의 물품(장비) 도입 및 비용 집행 기한을 확인하여 기한 내 구입설치가 완료(검수 완료)될 수 있도록 사전에 구매요청을 하여야 한다. <개정 2024.08.12., 2025.12.04., 2026.04.30.>\n1. 구매신청서 <개정 2025.12.04., 2026.04.30.>\n2. 용도설명서 <개정 2025.12.04., 2026.04.30.>\n3. 구매 신청 금액 산출 근거 서류(견적서, 산출내역서, 원가계산서 등) <신설 2026.04.30.>\n4. 구매 신청 근거 서류(연구계획서, 연구 계획 변경 서류, 구매 계획 내부 결재문서 등) <신설 2026.04.30.>\n\n5. 추정가격 2천만원 초과 구매 시 입찰에 필요한 서류(규격서, 과업지시서, 설계도서 등) <신설 2026.04.30.>\n6. 구매 시 필요하다고 인정되는 서류 <신설 2026.04.30.>\n⑦ 연구관리부서에서는 연구과제의 예산, 구매계획, 잔여연구기간, 관련 규정 등을 검토 한 후에 구매신청서를 첨부하여 구매부서에 구매요청을 하여야 한다. <개정 2025.12.04., 2026.04.30.>\n⑧ 시설공사의 경우 구매요구자는 구매 신청 전 본교 시설관리부서의 사전 검토 절차를 거쳐 구매요청을 하여야 한다. <개정 2024.08.12., 2026.04.30.>\n⑨ 중고 장비 또는 중고 물품 구매 신청 시 ‘중고물품 구매 신청서[별지 제1호]’를 첨 부하여 구매요청을 하여야 한다. <개정 2026.04.30.>\n⑩ 외자 물품 구매 신청 시 ‘외자 물품 구매 신청서[별지 제2호]’를 첨부하여 구매요청 을 하여야 한다. <신설 2026.04.30.>\n⑪ 구매요구자는 3천만원 이상의 연구시설장비의 구매 및 임차 등 관련 규정상 중앙행 정기관의 장의 사전 승인이 필요한 경우, 연구관리부서를 통해 승인 절차를 거친 후 관련 서류를 첨부하여 구매부서에 구매요청을 하여야 한다. <개정 2024.08.12.,\n\n2025.12.04.>\n⑫ 구매요구자가 다년도 계속과제에서 구매 신청과 대금 집행을 각각 다른 차년도 과제 에서 처리하고자 할 경우, 해당 과제의 연구비 확보가 가능하여야 하며 해당 대금 집 행 계획에 대해 연구비 지원기관의 확인을 받은 후 구매요청을 하여야 한다. <개정 2024.08.12., 2026.04.30.>\n⑬ 구매부서는 중앙구매 절차 없이 선구매로 판단되는 경우와 촉박한 구매 신청 등 납 기 내에 조달이 불가능하다고 판단되는 구매요청의 경우 이와 관련된 구매 행위 일체 를 거부할 수 있다. <개정 2025.12.04.>\n[본조 전문 개정 2022.05.12.]",
+      "citations": [
+        {
+          "doc_id": "10663",
+          "number": "7",
+          "evidence_id": "EV-A8400DCFB691DE6F6421",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=3"
+        },
+        {
+          "doc_id": "10663",
+          "number": "7",
+          "evidence_id": "EV-EAA31BED95BA35130CAF",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=3"
+        },
+        {
+          "doc_id": "10663",
+          "number": "7",
+          "evidence_id": "EV-714CC97F603C9965965C",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=4"
+        },
+        {
+          "doc_id": "10663",
+          "number": "15",
+          "evidence_id": "EV-6307A1D4A97D5A6EE52F",
+          "page": 7,
+          "end_page": 7,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=7"
+        },
+        {
+          "doc_id": "10663",
+          "number": "6",
+          "evidence_id": "EV-21A9C4C144C77A1146B0",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 8,
+      "q": "납품받은 물품을 검수할 때 어떤 사항을 점검하나요?",
+      "doc": "10664",
+      "article": "6",
+      "group": "existing",
+      "required": [
+        "정상적기능",
+        "하자",
+        "자산등재"
+      ],
+      "status": "EXCERPT",
+      "answer": "검수인은 관련서류 일체와의 일치여부 확인 및 연구비 부당집행행위를 감사하며, 주요 사항은 다음과 같다.\n1. 물품, 연구용역 및 공사 관련서류와의 일치여부\n2. 물품, 연구용역 및 공사의 정상적 기능 여부\n3. 물품의 파손, 변질, 감량 및 하자 여부\n4. 자산 등재 여부\n5. 업자 선정의 공정성 여부\n6. 예산 사용의 적정성\n7. 관련규정 준수 여부",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "6",
+          "evidence_id": "EV-56A8CE14751BF269FCCF",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=2"
+        },
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10663",
+          "number": "23",
+          "evidence_id": "EV-E174AB6634FC8C3AB6E0",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 9,
+      "q": "석박사통합과정 5학기의 학생인건비 계상기준은 얼마인가요?",
+      "doc": "10673",
+      "article": "13",
+      "group": "existing",
+      "required": [
+        "100%",
+        "300만원",
+        "5학기"
+      ],
+      "status": "EXCERPT",
+      "answer": "학생인건비는 계상률 100%를 기준으로 다음 각 호에서 정 한 금액으로 한다. <개정 2023.9.11., 2025. 9. 26.>\n1. 학사과정 : 월 130만원\n2. 석사과정 : 월 220만원\n3. 박사과정 : 월 300만원\n4. 석박사통합과정 <신설 2025. 9. 26.>\n가. 4학기 이하 석박사통합과정생 : 석사과정 기준 적용\n나. 5학기 이상 석박사통합과정생 : 박사과정 기준 적용",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "13",
+          "evidence_id": "EV-B27159F9946B34D84972",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        },
+        {
+          "doc_id": "10673",
+          "number": "14",
+          "evidence_id": "EV-DF6FA64A42249583D2CE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "20",
+          "evidence_id": "EV-C31B98EEB2D542FB2504",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 10,
+      "q": "학생인건비를 매월 어느 계좌로 이체하나요?",
+      "doc": "10673",
+      "article": "17",
+      "group": "existing",
+      "required": [
+        "매월",
+        "본인명의계좌"
+      ],
+      "status": "EXCERPT",
+      "answer": "제17조(학생인건비 지급)\n① 산학협력단은 연구참여확약서가 적절히 작성되었는지 등을 확인하고 관리하여야 한 다\n② 산학협력단은 연구참여확약서에 따라 해당 통합관리계정에서 매월 학생연구자의 본 인 명의 계좌로 학생인건비를 이체한다.\n③ 학생연구자의 계좌는 1인 1계좌를 원칙으로 한다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "14",
+          "evidence_id": "EV-DF6FA64A42249583D2CE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "20",
+          "evidence_id": "EV-C31B98EEB2D542FB2504",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 11,
+      "q": "학생에게 지급한 인건비를 연구실에서 다시 걷어 공동관리해도 되나요?",
+      "doc": "10673",
+      "article": "20",
+      "group": "existing",
+      "required": [
+        "회수",
+        "하여서는안"
+      ],
+      "status": "EXCERPT",
+      "answer": "누구든지 학생인건비를 학생연구자에게 지급하지 않고 다른 용도로 사용하거나 학생연구자에게 지급된 인건비를 회수하여 관리 또는 사용하 여서는 안되며, 산학협력단과 연구책임자는 학생인건비의 부당회수가 발생하지 않도록 주기적으로 관리하여야 한다. <개정 2023.9.11.>\n※ 학생인건비 부당회수 행위는 「국가연구개발혁신법」, 「국가연구개발혁신법 시행 령」 및 하위규정에 따라 제재 대상임",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "20",
+          "evidence_id": "EV-C31B98EEB2D542FB2504",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "15",
+          "evidence_id": "EV-D2A4F86662AF08B55C4D",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "14",
+          "evidence_id": "EV-DF6FA64A42249583D2CE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 12,
+      "q": "학생연구자 연구참여확약서는 어떤 단위로 체결하나요?",
+      "doc": "10673",
+      "article": "8",
+      "group": "existing",
+      "required": [
+        "학기",
+        "학년"
+      ],
+      "status": "EXCERPT",
+      "answer": "산학협력단장, 연구책임자는 학생연구자 연간 활용계획에 따라 학생연구자와 협의를 거쳐 연구참여확약서를 작성하고 학기(또는 학년) 단위로 연구참 여확약을 체결하여야 한다. 이 경우 연구참여확약서는 「국가연구개발사업 연구개발비 사용 기준」 별지 제1호 또는 제2호 서식을 활용하여야 하며, 다음 각 호의 사항을 고 려하여 작성하여야 한다. <개정 2023.9.11.>\n1. 연구 주제 및 분야, 주요 참여과제명, 연구수행내용, 역할, 참여기간 등 담당 업무를 구체적으로 작성하여야 한다.\n2. 금전적 보상, 학생인건비 부당회수 금지, 안전 및 인권·권리 보호 등에 관한 사항 을 포함하여야 한다.\n3. 연구개발업무와 무관한 업무는 명시 할 수 없다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "8",
+          "evidence_id": "EV-B7BFD4DB4AA23CB489C6",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        },
+        {
+          "doc_id": "10673",
+          "number": "5",
+          "evidence_id": "EV-15E9F28A16E34BA940D7",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 13,
+      "q": "연구노트 원본을 퇴직할 때 제가 가져갈 수 있나요?",
+      "doc": "10678",
+      "article": "8",
+      "also": [
+        [
+          "10678",
+          "9"
+        ]
+      ],
+      "group": "existing",
+      "required": [
+        "원본",
+        "소유할수없",
+        "허가"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 연구노트는 중앙대학교 연구개발사업의 유형적 결과물로서 협 약(계약)서에서 정하는 바에 따라 중앙대학교의 소유로 한다.\n② 연구자는 연구노트의 원본을 소유할 수 없으며, 해당분야의 연구 활용을 위해 사본 을 소유하고자 하는 경우 산학협력단장이 허가가 있는 경우에 한하여 소유할 수 있다.\n③ 제2항에 따라 연구자가 연구노트 사본을 소유하는 경우에는 이를 임의로 타인에게 양도하거나 매매할 수 없으며, 열람하게 할 경우에는 산학협력단장에게 열람 사실을 확인받아야 한다.",
+      "citations": [
+        {
+          "doc_id": "10678",
+          "number": "8",
+          "evidence_id": "EV-D81B9951F706F9BB7683",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=2"
+        },
+        {
+          "doc_id": "10678",
+          "number": "4",
+          "evidence_id": "EV-B7D8495E1633255E3956",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=1"
+        },
+        {
+          "doc_id": "10678",
+          "number": "6",
+          "evidence_id": "EV-EA4683752F3EE796527C",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 14,
+      "q": "실험노트에 잘못 적은 내용을 고칠 때 어떻게 수정해야 하나요?",
+      "doc": "10678",
+      "article": "7",
+      "group": "existing",
+      "required": [
+        "본래",
+        "사선",
+        "서명",
+        "일자"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 연구노트를 작성할 때에는 다음 각 호에 따라 작성하여야 한다.\n1. 정보적 가치와 증거적 가치를 모두 가질 수 있게 작성하여야 한다.\n2. 연구노트 작성대상 과제에 대하여 참여자별로 별도의 연구노트를 작성하여야 한다.\n3. 연구수행과정 및 결과를 빠짐없이 정확하고 상세하게 기재하여 제3자가 재현 가능 하도록 하여야 한다.\n4. 기재내용의 자의적 변조가 없이 사실만을 기재하여야 한다.\n5. 작성한 내용을 삭제하거나 수정하는 경우 본래의 내용이 보이게 사선을 그어 수정 하고 서명과 일자를 기재하여야 한다.\n6. 추가로 기입할 가능성을 배제하기 위해 빈 공간에는 사선을 긋고 여백임을 표시한다.\n7. 불리한 정보의 존재를 오해받지 않도록 한 페이지라도 찢어서는 안된다.\n8. 연구노트에 직접 기입할 수 없는 자료는 일자 순으로 고정한 후 테두리에 서명하고 날짜를 기록한다.",
+      "citations": [
+        {
+          "doc_id": "10678",
+          "number": "7",
+          "evidence_id": "EV-0CC78F4036101CB88F2D",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=2"
+        },
+        {
+          "doc_id": "10678",
+          "number": "6",
+          "evidence_id": "EV-EA4683752F3EE796527C",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=1"
+        },
+        {
+          "doc_id": "10678",
+          "number": "4",
+          "evidence_id": "EV-B7D8495E1633255E3956",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 15,
+      "q": "연구노트 보존기간은 언제부터 몇 년인가요?",
+      "doc": "10678",
+      "article": "9",
+      "group": "existing",
+      "required": [
+        "작성일",
+        "30년"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 연구노트를 소유하고 있는 산학협력단장은 중앙대학교 연구개발 사업의 수행을 통해 얻은 연구노트를 보관하고 관리할 책임이 있다.\n② 연구노트는 다음 각 호에 따라 보관․관리하여야 한다.\n1. 연구노트의 보존기간은 작성일로부터 30년으로 한다.\n2. 연구자는 연구과제가 종료 또는 중단되면 작성한 연구노트를 산학협력단에 제출하 여야 한다.\n3. 연구자는 퇴직, 휴직 및 참여변경 등의 사유가 있을 경우 해당 시점까지 작성한 연 구노트를 산학협력단에 반납하여야 한다.\n③ 산학협력단장은 연구노트의 관리대장을 구비하고, 사본의 회수와 폐기 등에 관한 사 항을 정하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10678",
+          "number": "9",
+          "evidence_id": "EV-62EF449206194423E73C",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=2"
+        },
+        {
+          "doc_id": "10678",
+          "number": "11",
+          "evidence_id": "EV-FC6F9A1548D493F1FC11",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=3"
+        },
+        {
+          "doc_id": "10678",
+          "number": "4",
+          "evidence_id": "EV-B7D8495E1633255E3956",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "cc0827e871a23ea139cf13108bf28796fa41166db5773541d95627b86f1ad38c",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10678#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 16,
+      "q": "직무발명을 한 연구자는 어디에 신고해야 하나요?",
+      "doc": "10674",
+      "article": "6",
+      "also": [
+        [
+          "10675",
+          "3"
+        ]
+      ],
+      "group": "existing",
+      "required": [
+        "통합연구관리시스템",
+        "산학협력단"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 직무발명규정 제6조에 따라 다음의 내용을 포함한 양식을 통 합연구관리시스템에 입력하여 산학협력단에 제출하여야 한다. <개정 2024.9.5.>\n1. 발명신고서 『지재권 제1호 서식』 가. 관련 연구과제 나. 발명의 공개여부 다. 공 동출원인 라. 심사청구 유무 및 출원목적 마. 해외출원여부 바. 출원완료 희망일 사. 기 술분류 아. 지식재산권 및 참고문헌 조사 자. 자기기술 평가 차. 선행기술자료조사서\n카. 기술개요\n2. 기술의 상세설명서(명세서) 『지재권 제2호 서식』\n② 발명자는 기술의 상세설명서를 다른 자료로 대체하여 제출할 수 있다.\n③ 산학협력단과 사건을 위임받은 대리인은 규정된 양식 이외에 추가적으로 필요한 자 료를 요청할 수 있고, 해당 발명자는 이에 성실히 협조하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10675",
+          "number": "3",
+          "evidence_id": "EV-AFA295769125DBDDBD0A",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "bc3dae535c491310e1c18f6ff13fd6ca094a22dcc92df3e7d26330180ff4408f",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10675#page=1"
+        },
+        {
+          "doc_id": "10661",
+          "number": "21",
+          "evidence_id": "EV-58FFFB71ED47CAF3CC88",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "5678a0400a0c39e96105284385867c83819230896503bcb54756a55c75bfeaa4",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10661#page=4"
+        },
+        {
+          "doc_id": "10674",
+          "number": "27",
+          "evidence_id": "EV-C4C1458FA2DC8B2F61EB",
+          "page": 7,
+          "end_page": 8,
+          "sha256": "b62d497078bef45d41eba49885006d4946ee957eda5305fd27f4fbc2740350bd",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10674#page=7"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 17,
+      "q": "직무발명 보상금을 받을 사람이 여럿일 때 지분은 어떻게 정하나요?",
+      "doc": "10674",
+      "article": "20",
+      "group": "existing",
+      "required": [
+        "발명신고시",
+        "모든발명자",
+        "동의"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 발명자가 2인 이상일 경우 특별한 사정이 없으면 보상 금의 지분은 발명신고시의 지분을 따른다. <개정 2017.9.7.>\n② 발명자의 요청이 있는 경우, 모든 발명자의 동의하에 보상금의 지분을 조정할 수 있다.\n③ 발명자간 이의로 지분 결정을 못할 경우 위원회의 심의이후 단장은 연구결과에 대 한 기여도 및 참여율을 반영하여 보상금 지분을 조정할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10674",
+          "number": "20",
+          "evidence_id": "EV-059C89FA71F4A0C05B53",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "b62d497078bef45d41eba49885006d4946ee957eda5305fd27f4fbc2740350bd",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10674#page=6"
+        },
+        {
+          "doc_id": "10676",
+          "number": "16",
+          "evidence_id": "EV-1BCD34414FFD57F506B1",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "1d27f514e949bb30b782fa441b974b4b81070ea03316c88ebfdbd6e86107d5c3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10676#page=5"
+        },
+        {
+          "doc_id": "10661",
+          "number": "21",
+          "evidence_id": "EV-58FFFB71ED47CAF3CC88",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "5678a0400a0c39e96105284385867c83819230896503bcb54756a55c75bfeaa4",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10661#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 18,
+      "q": "연구실에 간접비 적립금 환수가 발생하는 조건은 무엇인가요?",
+      "doc": "10680",
+      "article": "7",
+      "group": "existing",
+      "required": [
+        "사용범위",
+        "자격",
+        "잔액환수"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 간접비 적립금은 다음 각 호의 기준에 따라 산학협력단장이 환수를 진행할 수 있다.\n1. 간접비 적립금을 사용범위 이외의 용도로 사용한 경우 사용액 환수\n2. 정년퇴임, 이직, 징계 등으로 본교 교원 자격을 상실한 경우 잔액 환수\n3. 그 외 산학협력단장이 환수를 진행하여야 할 상황이라 판단하는 경우\n② 위 호의 환수요청에도 불구하고 환수가 이뤄지지 않을 경우 사업단(센터)운영비, 산학협력 마일리지 및 해당 연구책임자의 연구과제 연구비 지출을 전면 중단할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10680",
+          "number": "7",
+          "evidence_id": "EV-CA659DCD09A1AA222C90",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=4"
+        },
+        {
+          "doc_id": "10680",
+          "number": "4",
+          "evidence_id": "EV-240C168EF9EBDBE1D4C5",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=1"
+        },
+        {
+          "doc_id": "10669",
+          "number": "12",
+          "evidence_id": "EV-F831E4EF0E75B47B2F24",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "ea6db4f1063124f3054c34bab839e69dc9ea098b70b43e960bbcdc9b8b8c064f",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10669#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 19,
+      "q": "중앙대학교 산학협력단 연구원 임용 규정 제5조를 보여줘.",
+      "doc": "10666",
+      "article": "5",
+      "group": "existing",
+      "required": [
+        "내부결재",
+        "매월1일"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 연구원은 참여하는 외부 연구과제의 연구책임교수가 추천하고 산학협 력단장 내부결재를 득하여 산학협력단, 연구처 또는 사업단 소속으로 임용한다. <개정 2026.10.22.>\n② 연구책임교수는 연구원 임용 시 인건비(급여, 4대 사회보험 기관부담금, 퇴직금) 재 원을 연구비에서 확보하여야 한다. <개정 2024.8.12.>\n③ 연구원의 임용일은 매월 1일을 원칙으로 한다. <개정 2024.8.12.>\n④ 연구원의 보수는 별표1에 의거하여 연구원 자격기준별 월 급여를 초과할 수 없으며 사업 유형과 상관 없이 참여하는 전체 연구과제를 합산하여 매월 지급받는 총 금액으 로 정한다. 단, 해당 직위의 월 급여 기준 금액을 초과하여 지급할 필요가 있는 경우에 는 객관적인 평가 결과에 따라 산학협력단장이 월 급여를 달리 정할 수 있으며, 지급 대상, 평가 및 지급 기준에 관한 세부 사항은 ｢산학협력단 연구원 인건비 예외 적용에 관한 지침｣으로 정한다. <개정 2024.8.12., 2026.10.22.>\n⑤ 제4항에도 불구하고 연구비 지원기관이 별도로 자격 및 인건비 지급 기준을 사업규 정 또는 운영지침으로 정하고 서면으로 고지한 경우 해당 기준 내에서 월 급여를 계상 할 수 있으며, 단일 과제에 참여하는 경우에 한하여 적용한다. <개정 2024.8.12.>\n⑥ 타 기관 재직자는 연구원으로 임용할 수 없으며, 타 기관 재직 여부는 건강보험자 격득실확인서 및 4대 사회보험 가입자 가입내역 확인서로 확인한다. 단, 시간강사 신분 으로 타 기관의 사회보험 자격이 취득된 자는 예외로 한다. <개정 2024.8.12.>\n⑦ 연구책임교수는 연구원의 임용에 관한 제반 사항을 책임지며, 관련 법령에 의하여 과제별 계약기간에 납부 의무가 발생한 제반 비용을 연구과제에서 부담할 수 없는 경 우 연구책임교수가 예산을 별도로 확보하여 부담한다. <개정 2024.8.12.>\n⑧ 연구원 인건비 산정을 위한 경력의 인정 범위는 해당 분야의 근무 경력에 한하며, 증 빙서류로 경력증명서와 건강보험자격득실확인서를 제출하여야 한다. <개정 2025.04.25.>\n⑨ 연구책임교수는 산학협력단의 승인 없이 연구원에게 권고사직, 해고 등 근로계약 해 지를 임의로 구두 약정하거나 통보할 수 없다. <신설 2026.06.29.>",
+      "citations": [
+        {
+          "doc_id": "10666",
+          "number": "5",
+          "evidence_id": "EV-C8C602727EE6CF695B3A",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "7d53444c0fcbb2e7709d8d014e963d7d478b981b8eeba89941936b8ecadb6c12",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10666#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 20,
+      "q": "산학협력단 감사 규정 제18조에서 부정행위 제보를 어떻게 다루나요?",
+      "doc": "10672",
+      "article": "18",
+      "group": "existing",
+      "required": [
+        "익명",
+        "구체적증거"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 제보자는 연구 관련 부정행위를 산학협력단 홈페이 지 내 신고센터 또는 감사부서 메일로 제보할 수 있으며 실명으로 제보함을 원칙으로 한다. 다만, 익명으로 제보할 경우 구체적 증거를 제보한 경우이어야 하며, 감사부서는 그 제보 내용의 타당성 등 익명으로 제보된 부정행위에 대하여 검증·조치가 필요한지 검토하여야 한다.\n② 감사부서는 부정행위 제보에 대해 검증, 조치의 필요성이 판단되는 경우 협력감사부 서에 감사 진행 요청을 하되, 관련 법령이 정한 절차에 따라야 하며 조사과정에서 중대 한 법령의 위반사항이 발견된 경우 즉시 연구비지원기관의 장에게 보고하여야 한다. <개정 2023.9.11.>\n③ 감사부서는 익명 제보가 제1항에 따른 검토 결과 다음 각 호의 어느 하나에 해당하 여 검증ㆍ조치를 해야 할 필요성이 없다고 판단하는 경우 그 결과 및 이유를 익명 제 보를 한 사람에게 통보해야 한다. 단, 허위사실인 줄 알았음에도 이를 제보한 신고자는 산학협력단장이 총장에게 징계 또는 처분을 요구할 수 있다.\n1. 익명 제보의 내용이 거짓ㆍ허위인 경우\n2. 익명 제보의 내용이 명백히 부정행위와 관련이 없는 경우\n3. 제1호 또는 제2호에 해당하여 검증ㆍ조치를 해야 할 필요성이 없다고 판단한 내용 을 다시 제보한 경우",
+      "citations": [
+        {
+          "doc_id": "10672",
+          "number": "18",
+          "evidence_id": "EV-D62DACAA614C23EB6441",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "1204268ff18c47f0c05e812461593a7c8f2282459966770a8288d213fe7db3e0",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10672#page=5"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 21,
+      "q": "교수창업 규정에서 재학생의 학생창업 지원은 어떻게 정해져 있나요?",
+      "doc": "10677",
+      "article": "13",
+      "group": "existing",
+      "required": [
+        "재학생",
+        "저촉되지않는"
+      ],
+      "status": "EXCERPT",
+      "answer": "본교의 재학생이 벤처기업을 창업하고자 하는 경우에는 관계 법령 및 본교 규정에 저촉되지 않는 범위 안에서 이 규정에 준하여 지원할 수 있다. <개정 2024. 9. 19.>\n[본조 신설 2016.11.30.]",
+      "citations": [
+        {
+          "doc_id": "10677",
+          "number": "13",
+          "evidence_id": "EV-A7F49DF0824855A427D9",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "6d755cbdb9e64d1c1adf74cd10344ec7b18d275186be43384c6632e3ff61a8ed",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10677#page=6"
+        },
+        {
+          "doc_id": "10677",
+          "number": "4의2",
+          "evidence_id": "EV-D50C70868F8A84A3DEA5",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "6d755cbdb9e64d1c1adf74cd10344ec7b18d275186be43384c6632e3ff61a8ed",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10677#page=3"
+        },
+        {
+          "doc_id": "10677",
+          "number": "14",
+          "evidence_id": "EV-16D2718FA3E33B0E07BA",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "6d755cbdb9e64d1c1adf74cd10344ec7b18d275186be43384c6632e3ff61a8ed",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10677#page=6"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 22,
+      "q": "연구개발사업 보안관리 지침에 따른 보안사고 처리 절차가 궁금해요.",
+      "doc": "10679",
+      "article": "9",
+      "group": "existing",
+      "required": [
+        "즉시",
+        "통보",
+        "재발방지"
+      ],
+      "status": "EXCERPT",
+      "answer": "① 산학협력단장은 연구개발과제 관련 정보자료의 유출, 연구개발 정보시스템 해킹 등의 보안사고가 발생한 경우 사고일시·장소, 사고자 인적사항, 사고내 용 등을 즉시 소관 중앙행정기관의 장에게 통보하고 필요한 조치를 취하여야 한다.\n② 중앙행정기관에서 보안사고 조사시 산학협력단장과 연구책임자 등은 조사에 성실히 협 조한다.\n③ 산학협력단장은 조사가 종결될 때까지 관련 내용을 공개하지 아니하여야 하며, 사고 수 습 후 재발방지 대책을 마련하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10679",
+          "number": "9",
+          "evidence_id": "EV-802259AE080B622AE87D",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "b14c5b0035daa2c4936ce0a602ee0ba41ad64d035041a29877c32919ee7618bb",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10679#page=3"
+        },
+        {
+          "doc_id": "10679",
+          "number": "3",
+          "evidence_id": "EV-742C6E5EB16B8858FF3C",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "b14c5b0035daa2c4936ce0a602ee0ba41ad64d035041a29877c32919ee7618bb",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10679#page=1"
+        },
+        {
+          "doc_id": "10679",
+          "number": "4",
+          "evidence_id": "EV-D16E75626599391AD962",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "b14c5b0035daa2c4936ce0a602ee0ba41ad64d035041a29877c32919ee7618bb",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10679#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 23,
+      "q": "산학협력단 정관상 회계연도는 언제 시작해서 언제 끝나나요?",
+      "doc": "10661",
+      "article": "16",
+      "group": "existing",
+      "required": [
+        "3월1일",
+        "2월말일"
+      ],
+      "status": "EXCERPT",
+      "answer": "산학협력단의 회계연도는 대학의 회계연도와 같다.\n③ 삭제 <2025. 3. 10.>\n\n이 법인의 회계연도는 3월 1일부터 익년 2월 말일까지로 한다.",
+      "citations": [
+        {
+          "doc_id": "10661",
+          "number": "16",
+          "evidence_id": "EV-8FBDAA9A8016771E43B4",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "5678a0400a0c39e96105284385867c83819230896503bcb54756a55c75bfeaa4",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10661#page=4"
+        },
+        {
+          "doc_id": "cau-charter",
+          "number": "12",
+          "evidence_id": "EV-DD1006B6EF74D96EC7BE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "eea96555ce18b6b0a494cffa11ac4ae28c646c746e61131d5b650aa924f3085b",
+          "official_url": "https://www.cau.ac.kr/ajaxFile/FR_SVC/CampusRulePDFDownload2.do?FILE_PATH=%2FCAU%2F911%2F0001%2F20260430%2F&FILE_NM=1-1+%ED%95%99%EA%B5%90%EB%B2%95%EC%9D%B8+%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EA%B4%80%2820260430%29.pdf#page=4"
+        },
+        {
+          "doc_id": "10662",
+          "number": "13",
+          "evidence_id": "EV-448F9EA81E41F9621273",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "6a8c2be6315cafc9351ca739b4370c0f0ed142d9ca745834efe2a1e94c71587d",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10662#page=6"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 24,
+      "q": "전산업무 개발을 외부에 맡길 때 산학협력단 전산정보업무 운영규정은 어떻게 정하나요?",
+      "doc": "10665",
+      "article": "9",
+      "group": "existing",
+      "required": [
+        "자체개발이어려운",
+        "외부용역"
+      ],
+      "status": "EXCERPT",
+      "answer": "개발대상 업무의 규모, 소요기간, 인원 등의 부족으로 인하여 전산담당부 서에서 자체개발이 어려운 개발업무의 일부 또는 전부를 외부 용역으로 시행할 수 있 다.",
+      "citations": [
+        {
+          "doc_id": "10665",
+          "number": "9",
+          "evidence_id": "EV-F4D414B4B3B0BBD45AAA",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "bc343709e88bfb4494fe60034a8cfa5288cbb16b3edfd9a81c50c86cc9d31dad",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10665#page=2"
+        },
+        {
+          "doc_id": "10665",
+          "number": "7",
+          "evidence_id": "EV-31EC25B89B84AA9EFB38",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "bc343709e88bfb4494fe60034a8cfa5288cbb16b3edfd9a81c50c86cc9d31dad",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10665#page=2"
+        },
+        {
+          "doc_id": "10665",
+          "number": "3",
+          "evidence_id": "EV-FC1EA78A1C6A0B31AC8E",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "bc343709e88bfb4494fe60034a8cfa5288cbb16b3edfd9a81c50c86cc9d31dad",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10665#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 25,
+      "doc": "10664",
+      "article": "4",
+      "q": "납품이 끝났는데 산단에서 검수를 맡는 부서는 어디인가요?",
+      "required": [
+        "산학감사팀"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "산학협력단 산학감사팀에서 검수를 주관한다.",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "4",
+          "evidence_id": "EV-DDA7317B14A6A7B5AAA7",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10663",
+          "number": "23",
+          "evidence_id": "EV-E174AB6634FC8C3AB6E0",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 26,
+      "doc": "10664",
+      "article": "5",
+      "q": "검수가 끝나기 전에 납품 대금을 지급해도 되나요?",
+      "required": [
+        "검수를득하지않은",
+        "대금을지급"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "다음과 같은 검수 원칙을 준수한다.\n1. 검수는 구매자의 검수를 요청 받아 물품의 반입 직후 또는 반출 직전, 연구용역, 개·보수공사 완료 직후 행하는 것을 원칙으로 한다.\n2. 검수인은 발생주의에 입각하여 청구한 내용과 일치한 경우에만 책임 검수한다.\n3. 구매요구자 또는 연구책임자는 납품 및 공사 완료된 건에 대하여 사진 혹은 결과보 고서 등의 증빙자료를 관리기관의 통합연구관리시스템에 저장해야 한다.\n4. 검수인의 검수를 득하지 않은 모든 물품 및 공사에 대해서는 대금을 지급하거나 인 수하여 사용할 수 없다.\n5. 성질상 제작 및 설치과정이 중요한 물품 또는 시설물의 제작, 설치의 검수는 제작 및 설치과정에서도 검수할 수 있다.\n6. 검수에 요하는 일체의 비용과 검수를 위한 변형, 소모, 파손 또는 변질로 생기는 손 상은 납품자의 부담으로 하며, 업체결정 이전에 이를 알려야 한다.\n7. 검수 대상물이 다량으로 일괄 납품되는 물품인 경우 무작위로 표본을 발췌하여 검 수할 수 있다.\n8. 선지급금(선지급 외자구입물품)에 대하여는 그 대금의 지급 시 중간검수를 생략할 수 있다.\n9. 가검수는 원칙적으로 인정하지 않으나 천재지변에 해당하는 사태의 예방, 복구 및 돌발적인 실험 등의 연구의 차질이 예상되는 경우에 발생된 사전 물품의 인수행위는 사유발생 1주일 이내에 연구책임자가 경위서를 산학협력단에 제출하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10663",
+          "number": "23",
+          "evidence_id": "EV-E174AB6634FC8C3AB6E0",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        },
+        {
+          "doc_id": "10663",
+          "number": "24",
+          "evidence_id": "EV-7B51483B9F87B3837BCD",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 27,
+      "doc": "10664",
+      "article": "5",
+      "q": "공사가 끝나면 연구책임자가 완료 사진을 어디에 올려야 하나요?",
+      "required": [
+        "통합연구관리시스템",
+        "저장"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "검수인은 다음과 같은 절차에 따라 검수한다.\n1. 구매 담당자는 발주와 동시에 관계서류(물품구입신청서, 시방서, 견적서, 계약서 등) 를 검수인이 확인할 수 있도록 관리기관의 통합연구관리시스템에 저장한다.\n2. 검수인은 관련서류와 구매자 또는 연구책임자의 증빙자료 및 검수확인서(별지 제1 호)를 통하여 제6조에 따라 검수한다.\n3. <삭제 2026.06.29.>\n4. 제6조 각 호의 이상이 있을 때 검수를 보류 또는 거부할 수 있다.\n5. 감가 조건부 합격품인 경우에 대하여 재검수를 할 수 있다.\n6. 검수인은 이상 없이 검수가 끝난 물품, 연구용역 및 공사에 대하여 검수결과를 산학 협력단장에게 보고하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "7",
+          "evidence_id": "EV-3FFAA3C7C2456D17A33E",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=2"
+        },
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10663",
+          "number": "24",
+          "evidence_id": "EV-7B51483B9F87B3837BCD",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        }
+      ],
+      "hit1": false,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 28,
+      "doc": "10664",
+      "article": "7",
+      "q": "물품을 발주한 구매담당자가 관계서류를 올리는 시점은 언제인가요?",
+      "required": [
+        "발주와동시에",
+        "통합연구관리시스템"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "검수인은 다음과 같은 절차에 따라 검수한다.\n1. 구매 담당자는 발주와 동시에 관계서류(물품구입신청서, 시방서, 견적서, 계약서 등) 를 검수인이 확인할 수 있도록 관리기관의 통합연구관리시스템에 저장한다.\n2. 검수인은 관련서류와 구매자 또는 연구책임자의 증빙자료 및 검수확인서(별지 제1 호)를 통하여 제6조에 따라 검수한다.\n3. <삭제 2026.06.29.>\n4. 제6조 각 호의 이상이 있을 때 검수를 보류 또는 거부할 수 있다.\n5. 감가 조건부 합격품인 경우에 대하여 재검수를 할 수 있다.\n6. 검수인은 이상 없이 검수가 끝난 물품, 연구용역 및 공사에 대하여 검수결과를 산학 협력단장에게 보고하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "7",
+          "evidence_id": "EV-3FFAA3C7C2456D17A33E",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=2"
+        },
+        {
+          "doc_id": "10663",
+          "number": "24",
+          "evidence_id": "EV-7B51483B9F87B3837BCD",
+          "page": 9,
+          "end_page": 9,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=9"
+        },
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 29,
+      "doc": "10664",
+      "article": "8",
+      "q": "특수 장비 검수에 전문 기술이 필요하면 누구에게 의뢰할 수 있나요?",
+      "required": [
+        "전문가",
+        "전문기관",
+        "기술검수원"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 검수인은 전문지식이나 기술검사가 필요한 특수한 경우에 대하여 해 당 분야의 전문가, 전문기관 또는 대학의 기술검수원에게 검수를 의뢰할 수 있다. <개 정 2026.06.29.>\n② 제1항에 따라 대학의 기술검수원에게 검수를 의뢰하는 경우, 그 구성·임기·수당 등 세부사항에 대해서는 대학의 ｢검수업무처리내규｣를 준용한다. 다만, 수당은 학기당 10만원 범위에서 1학기 수당은 8월에, 2학기 수당은 차년도 2월에 지급할 수 있다. <신 설 2026.06.29., 개정 2026.09.08.>",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "8",
+          "evidence_id": "EV-836FD9ADD6330F33B9F5",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=2"
+        },
+        {
+          "doc_id": "10680",
+          "number": "6",
+          "evidence_id": "EV-39F13AF472AA676E77C0",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=2"
+        },
+        {
+          "doc_id": "10663",
+          "number": "18",
+          "evidence_id": "EV-46FE02C8796F0A4B162D",
+          "page": 8,
+          "end_page": 8,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=8"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 30,
+      "doc": "10664",
+      "article": "9",
+      "q": "입회검수에 설계자도 참여를 요청받을 수 있나요?",
+      "required": [
+        "설계자",
+        "전문가",
+        "요청"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "검수인은 전문지식이나 기술검사가 필요한 특수한 경우에 대하여 다음 각 호의 관계자를 입회하도록 요청하여 검수할 수 있다.\n1. 구매요구자 또는 연구책임자\n2. 사용자 또는 관리예정자\n3. 설계자 또는 전문가",
+      "citations": [
+        {
+          "doc_id": "10664",
+          "number": "9",
+          "evidence_id": "EV-2F1034FDC844B03339C3",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=3"
+        },
+        {
+          "doc_id": "10664",
+          "number": "5",
+          "evidence_id": "EV-E1A89B459AB72483823A",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=1"
+        },
+        {
+          "doc_id": "10664",
+          "number": "7",
+          "evidence_id": "EV-3FFAA3C7C2456D17A33E",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "718971917650bcdd7db0fcebedca03fc8b10d38d4823c02fdf20e09479719ce7",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10664#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 31,
+      "doc": "10667",
+      "article": "4",
+      "q": "연구비 수입과 지출은 어느 회계에 편성하나요?",
+      "required": [
+        "산학협력단회계",
+        "세입",
+        "세출예산"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "연구비의 수입과 지출은 산학협력단회계의 세입·세출예산에 편성한다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "4",
+          "evidence_id": "EV-AE0ACF13F8C173656966",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=1"
+        },
+        {
+          "doc_id": "10668",
+          "number": "4",
+          "evidence_id": "EV-AD32A56E9E9B453703F4",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "11",
+          "evidence_id": "EV-88606007B5D6F1E65AEB",
+          "page": 5,
+          "end_page": 6,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=5"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 32,
+      "doc": "10667",
+      "article": "8",
+      "q": "연구비 사용 후 영수증과 증빙서류는 어디에 제출하나요?",
+      "required": [
+        "증빙서류",
+        "산학협력단",
+        "제출"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 연구책임자는 연구계획서에 의거하여 연구비를 사용하여야 하며 연구목적 이외에 부당하게 사용하여서는 안 된다.\n② 연구책임자는 연구비를 사용한 후 영수증과 기타 증빙서류를 산학협력단에 제 출하여야 한다.\n③ 연구비 사용에 대한 1차적 책임은 연구책임자가 진다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "8",
+          "evidence_id": "EV-08DD94CEE7AEC530B422",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "24",
+          "evidence_id": "EV-3147B4CF111696A95C67",
+          "page": 25,
+          "end_page": 26,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=25"
+        },
+        {
+          "doc_id": "10680",
+          "number": "6",
+          "evidence_id": "EV-38F55AF2A413C70AE16F",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 33,
+      "doc": "10667",
+      "article": "8",
+      "q": "연구비 사용에 대한 1차 책임은 누가 지나요?",
+      "required": [
+        "1차적책임",
+        "연구책임자"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 연구책임자는 연구계획서에 의거하여 연구비를 사용하여야 하며 연구목적 이외에 부당하게 사용하여서는 안 된다.\n② 연구책임자는 연구비를 사용한 후 영수증과 기타 증빙서류를 산학협력단에 제 출하여야 한다.\n③ 연구비 사용에 대한 1차적 책임은 연구책임자가 진다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "8",
+          "evidence_id": "EV-08DD94CEE7AEC530B422",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "4",
+          "evidence_id": "EV-AD32A56E9E9B453703F4",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "25",
+          "evidence_id": "EV-AC95D8DB1C38D40EA493",
+          "page": 26,
+          "end_page": 26,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=26"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 34,
+      "doc": "10667",
+      "article": "10",
+      "q": "연구비 선배정을 받았는데 지원기관 돈이 들어오면 언제 정산하나요?",
+      "required": [
+        "입금되는즉시",
+        "정산"
+      ],
+      "group": "added",
+      "also": [
+        [
+          "10668",
+          "12"
+        ]
+      ],
+      "status": "EXCERPT",
+      "answer": "① 지원기관의 연구비 입금 지연(1개월 이상)으로 인해 직접비 예산 미집행으로 연구수행이 이루어지지 않을 경우 관리기관장은 예산을 선배정 할 수 있다.\n② 적용대상 연구과제는 본교가 주관(공동, 위탁 과제포함)연구기관으로 정부부처 및 산 하기관에서 지원하는 국가연구개발사업 및 연구용역사업(산업체 등 제외)에 한하며, 지 원예산은 직접비 중 연구수당, 교원인건비, 위탁연구개발비, 국제공동연구개발비, 연구 혁신비를 제외한 연구에 필요한 예산으로 한다. <개정 2022.12.2., 2026.6.29.>\n③ 지원규모는 연구비 중 직접비의 최대 30%까지 지원하는 것으로 하고, 연구관리자는 연구비 예산선배정 신청서에 연구책임자의 시급을 요하는 사유 및 근거를 첨부하여 내 부 승인을 득한 후 지원하도록 한다. 단, 지원기관(산업체 포함)의 요청 등이 있는 경우 는 협의를 통하여 예외로 한다. <개정 2022.12.2., 2025.2.11.>\n④ 연구관리자는 지원기관으로부터 연구비가 입금되는 즉시 예산 선배정 정산을 완료해 야하며, 회계연도말 지원확정 연구과제 중 1차분 연구비가 3월 이후에 입금되는 경우, 회계결산상의 재정손실을 방지하기 위하여 연구비 예산 선배정을 1~2월 중에는 하지 않는 것을 원칙으로 한다. 다만, 연구과제의 성격 상 불가피한 경우에 한하여 관리기관 장이 인정하는 최소한의 범위 내에서 예산 선배정을 할 수 있다.\n⑤ 연구비 예산을 선배정 받아 집행한 후, 연구책임자의 귀책사유로 인해 지원기관으로 부터 해당 연구과제(계약)가 취소(파기)되거나 연구비가 입금되지 않아 재정손실이 발생 하는 경우에는 연구책임자가 변제의 책임을 진다.",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "12",
+          "evidence_id": "EV-6C2EE7F850BC464BEFAC",
+          "page": 6,
+          "end_page": 6,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=6"
+        },
+        {
+          "doc_id": "10667",
+          "number": "10",
+          "evidence_id": "EV-ABE72D8DA07140E3CF99",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10668",
+          "number": "25",
+          "evidence_id": "EV-0625BA15C550C7BE353D",
+          "page": 27,
+          "end_page": 27,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=27"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 35,
+      "doc": "10667",
+      "article": "14",
+      "q": "연구가 끝나면 과제에서 산 기자재는 누구 재산이 되나요?",
+      "required": [
+        "별도의정함이없는한",
+        "산학협력단재산"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 연구수행과정에서 발생한 연구용기자재 및 기 타 부산물에 대하여는 연구비지원기관의 계약에서 별도의 정함이 없는 한 연구종 료와 동시에 산학협력단 재산으로 귀속하여야 한다.\n② 연구책임자는 이관대상이 되는 물품의 목록을 작성하여 산학협력단에 통지하 고 산학협력단은 해당부서에 이를 이관하여야 한다.\n③ 지식재산권 등의 출원 및 기술이전계약 등에 관한 사항은 본교 ｢직무발명 규 정｣에 따른다. <개정 2024. 7. 31.>\n[본조 제목 개정 2024. 7. 31.]",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "14",
+          "evidence_id": "EV-553667C79D7F8614A17B",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=3"
+        },
+        {
+          "doc_id": "10663",
+          "number": "18",
+          "evidence_id": "EV-46FE02C8796F0A4B162D",
+          "page": 8,
+          "end_page": 8,
+          "sha256": "8350dcfb429d15472eb3117d4512178017eb8d1d140589a08732b1c01a947521",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10663#page=8"
+        },
+        {
+          "doc_id": "10680",
+          "number": "6",
+          "evidence_id": "EV-39F13AF472AA676E77C0",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "c4038c19b9827da5a4724b50d26ef288b19defe9860318e2cf72326d3bce0664",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10680#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 36,
+      "doc": "10667",
+      "article": "15",
+      "q": "지원기관이 별도의 간접비 징수율을 정했다면 어느 비율을 적용하나요?",
+      "required": [
+        "해당징수율의최대치"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 간접비는 모든 연구비에 대하여 징수함을 원칙으로 한다.\n② 간접비 징수는 과학기술정보통신부 간접비계상기준산출위원회에서 정한 본교 의 고시율을 따르되, 연구비지원기관에서 별도로 정한 징수율이 있는 경우에는 해당 징수율의 최대치로 한다. <개정 2023. 9. 20.>\n③ 간접비는 ｢산학협력단회계처리규칙｣에 의거하여 산학협력단에서 관리한다.\n④ 간접비는 산학협력단 및 본교의 연구진흥, 산학협력 인력양성, 기술개발·사업 화, 창업지원 및 산학협력 인프라 구축 등을 위하여 사용한다. <개정 2023. 9. 20.>\n⑤ 간접비의 징수 및 관리에 관한 세부사항은 ｢연구간접비의 징수 및 관리에 관 한 시행세칙｣으로 정한다. <개정 2024. 7. 31.>",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "15",
+          "evidence_id": "EV-F92727C6191E4F72E256",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=3"
+        },
+        {
+          "doc_id": "10669",
+          "number": "4",
+          "evidence_id": "EV-C93C8A55F71960440F5B",
+          "page": 1,
+          "end_page": 2,
+          "sha256": "ea6db4f1063124f3054c34bab839e69dc9ea098b70b43e960bbcdc9b8b8c064f",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10669#page=1"
+        },
+        {
+          "doc_id": "10669",
+          "number": "3",
+          "evidence_id": "EV-F5B2EC2BC28A826A5924",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "ea6db4f1063124f3054c34bab839e69dc9ea098b70b43e960bbcdc9b8b8c064f",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10669#page=1"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 37,
+      "doc": "10667",
+      "article": "7",
+      "q": "연구보조원 인건비는 누구 계좌로 입금하나요?",
+      "required": [
+        "본인의예금계좌",
+        "직접계좌이체"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 연구책임자는 연구비집행계획에 따라 산학협력단에 연구비 의 지급을 청구한다.\n② 산학협력단은 전항의 연구비지급 청구서와 연구비예산 및 잔액을 검토한 후 지정된 금융기관의 예금계좌로 입금해야 한다.\n③ 연구비 중 연구보조원 등의 인건비는 연구책임자가 제출한 인건비지급청구서 에 의해 인건비 지급 대상자 본인의 예금계좌로 직접 계좌이체한다.",
+      "citations": [
+        {
+          "doc_id": "10667",
+          "number": "7",
+          "evidence_id": "EV-D9BC5FB5795C7E56797C",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "14",
+          "evidence_id": "EV-DF6FA64A42249583D2CE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 38,
+      "doc": "10668",
+      "article": "26",
+      "q": "사용실적보고서를 제출하지 않는 과제의 남은 연구비는 언제 간접비로 흡수할 수 있나요?",
+      "required": [
+        "미제출",
+        "종료일로부터1년"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 사용실적보고서 제출 대상 연구과제는 연구 기간 종료 후 미 사용연구비 잔액을 간접비로 흡수할 수 있다.\n② 사용실적보고서 미제출 대상 연구과제는 연구 기간 종료일로부터 1년이 경과된 날에 미사용연구비잔액을 간접비로 흡수할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "26",
+          "evidence_id": "EV-B85A754087B042E8CCDC",
+          "page": 27,
+          "end_page": 27,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=27"
+        },
+        {
+          "doc_id": "10669",
+          "number": "3",
+          "evidence_id": "EV-F5B2EC2BC28A826A5924",
+          "page": 1,
+          "end_page": 1,
+          "sha256": "ea6db4f1063124f3054c34bab839e69dc9ea098b70b43e960bbcdc9b8b8c064f",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10669#page=1"
+        },
+        {
+          "doc_id": "10667",
+          "number": "15",
+          "evidence_id": "EV-F92727C6191E4F72E256",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "cce8c5afab5736dc2dfbc67bbfbeb460484650d0a7243f6a779e40cc09189c86",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10667#page=3"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 39,
+      "doc": "10668",
+      "article": "27",
+      "q": "편의상 공동연구원 이름으로 연구과제번호를 받을 수 있나요?",
+      "required": [
+        "공동연구원",
+        "부여하지아니"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "연구과제번호는 연구책임자에 한하여 부여하며, 연구과제 수행의 편의를 위한 공동연구원 명의의 연구과제번호는 부여하지 아니한다.",
+      "citations": [
+        {
+          "doc_id": "10668",
+          "number": "27",
+          "evidence_id": "EV-3DDFD181A04E1B1EB678",
+          "page": 27,
+          "end_page": 27,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=27"
+        },
+        {
+          "doc_id": "10668",
+          "number": "11",
+          "evidence_id": "EV-88606007B5D6F1E65AEB",
+          "page": 5,
+          "end_page": 6,
+          "sha256": "434a9805275b0b0398650f7b3145fc783f822edb04696c50f2b058d95d42dbe3",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10668#page=5"
+        },
+        {
+          "doc_id": "10674",
+          "number": "10",
+          "evidence_id": "EV-5E2AAC9A8AE141BCFFBB",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "b62d497078bef45d41eba49885006d4946ee957eda5305fd27f4fbc2740350bd",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10674#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 40,
+      "doc": "10673",
+      "article": "5",
+      "q": "학생연구자가 취업하면 누구와 사전 협의하고 변경사항을 통보하나요?",
+      "required": [
+        "연구책임자및산학협력단",
+        "사전협의"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "학생연구자는 다음 각 호의 책임과 의무를 가진다.\n1. 연구책임자의 지도에 따라 연구참여확약서에서 정한 담당업무를 신의와 성실에 따라 수행\n2. 연구수행 시 연구윤리 및 보안 등 관련 규정을 준수하고, 특이사항은 연구책임자에게 보고\n3. 학적변동, 업무수행 불가능, 취업 등 변경사항 발생 시 연구책임자 및 산학협력단과 사 전 협의 및 변경사항 통보 <개정 2023.9.11.>\n4. 연구과제 참여를 통해 취득한 유·무형의 모든 정보를 연구과제 수행 중은 물론 참여종 료 또는 연구종료 후에도 기밀로 유지해야 하며, 해당 연구 과제 참여 종료(또는 중단)되는 즉시 모든 관련 자료를 연구책임자에게 반납\n5. 연구책임자의 인건비 공동관리 등 부당행위 인지 시, 즉시 해당 사항을 산학협력단에 고지",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "5",
+          "evidence_id": "EV-15E9F28A16E34BA940D7",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "15",
+          "evidence_id": "EV-D2A4F86662AF08B55C4D",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 41,
+      "doc": "10673",
+      "article": "9",
+      "q": "학생연구자의 업무량이 달라져 인건비를 조정할 때 연구참여확약 변경이 가능한가요?",
+      "required": [
+        "협의를거쳐",
+        "업무량변동"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "산학협력단장과 연구책임자, 학생연구자는 다음 각 호의 경우 에만 협의를 거쳐 연구참여확약서를 변경할 수 있다. <개정 2023.9.11.>\n1. 연구개발과제 협약 체결‧변경‧중단‧해약\n2. 학생연구자 학적 변동\n3. 학생연구자 개인의 사정\n4. 학생연구자가 질병‧실종‧형사소추 등으로 업무수행이 불가능한 경우\n5. 학생연구자 업무량 변동에 따라 학생연구자에게 지급하는 학생인건비 금액을 변경 하려는 경우 <신설 2023.9.11.>",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        },
+        {
+          "doc_id": "10673",
+          "number": "8",
+          "evidence_id": "EV-B7BFD4DB4AA23CB489C6",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 42,
+      "doc": "10673",
+      "article": "10",
+      "q": "연구참여확약서에 없는 사적인 일을 학생에게 맡겨도 되나요?",
+      "required": [
+        "사적업무",
+        "동원해서는안"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "연구책임자는 학생연구자에게 연구참여확약서 내용과 무관한 업무 를 지시하거나 협약에 명시되지 않은 학내·외 기여·봉사 활동이나 사적 업무에 동원 해서는 안된다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "10",
+          "evidence_id": "EV-0FBD30EB12FE15349844",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        },
+        {
+          "doc_id": "10673",
+          "number": "8",
+          "evidence_id": "EV-B7BFD4DB4AA23CB489C6",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 43,
+      "doc": "10673",
+      "article": "12",
+      "q": "연구참여확약과 무관한 일을 지시받은 학생은 누구에게 시정을 요구할 수 있나요?",
+      "required": [
+        "거부할권리",
+        "연구책임자에게시정"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "학생연구자는 연구참여확약서 내용과 무관한 업무 등 부당 업무를 거부할 권리를 가지며, 연구책임자에게 시정을 요구할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "12",
+          "evidence_id": "EV-8E33664E512E9F599F3C",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        },
+        {
+          "doc_id": "10673",
+          "number": "8",
+          "evidence_id": "EV-B7BFD4DB4AA23CB489C6",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 44,
+      "doc": "10673",
+      "article": "15",
+      "q": "학생별 인건비를 정할 때 어떤 참여 정보를 고려하나요?",
+      "required": [
+        "참여내역",
+        "참여기간",
+        "참여시간"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "연구책임자는 학생연구자별 인건비 산정 시 연구 참여내역, 참여기간 및 참여시간 등을 고려하여 객관적 기준에 따라 공정하고 투명하게 산정하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "15",
+          "evidence_id": "EV-D2A4F86662AF08B55C4D",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "20",
+          "evidence_id": "EV-C31B98EEB2D542FB2504",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10662",
+          "number": "18의2",
+          "evidence_id": "EV-DF4CEBAA8F91DE3FFA98",
+          "page": 7,
+          "end_page": 7,
+          "sha256": "6a8c2be6315cafc9351ca739b4370c0f0ed142d9ca745834efe2a1e94c71587d",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10662#page=7"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 45,
+      "doc": "10673",
+      "article": "18",
+      "q": "학생인건비 수입과 지출, 잔액을 관리하는 주체는 어디인가요?",
+      "required": [
+        "산학협력단",
+        "관리"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "산학협력단은 학생인건비 수입·지출·잔액에 관한 사항을 관리 하고, 사용자가 편리하게 사용할 수 있도록 전산시스템을 구축 등 관리체계를 마련하여 운영하여야 한다. 학생인건비 관리 등을 위한 세부사항은 별도의 지침에 따라 운영할 수 있다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "18",
+          "evidence_id": "EV-12550A7051513616568C",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "20",
+          "evidence_id": "EV-C31B98EEB2D542FB2504",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 46,
+      "doc": "10673",
+      "article": "19",
+      "q": "학생연구자 지원규정 자체점검은 얼마나 자주 하나요?",
+      "required": [
+        "연1회이상"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "산학협력단은 동 규정에 정하고 있는 사항에 대해서 연 1회 이상 자체 점검을 실시하고 「국가연구개발사업 연구개발비 사용기준」별지 제9호 서식을 활용하 여 결과보고서를 작성하여야 한다. 아울러 자체점검 결과 개선이 필요한 사항은 빠른 시일 내에 조치될 수 있도록 노력하여야 한다. <개정 2023.9.11.>",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "19",
+          "evidence_id": "EV-EFB877A60978D30BC919",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "15",
+          "evidence_id": "EV-D2A4F86662AF08B55C4D",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "5",
+          "evidence_id": "EV-15E9F28A16E34BA940D7",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 47,
+      "doc": "10673",
+      "article": "24",
+      "q": "통합관리계정의 학생인건비 규모를 물으면 다른 학생의 지출 내역도 볼 수 있나요?",
+      "required": [
+        "정보를공개",
+        "개인정보사항은공개하지아니"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "학생연구자는 본인이 소속된 통합관리계정의 연구개발과제 수행현황, 학생인건비 규모 등에 대한 정보를 연구개발기관 또는 연구책임자에게 요청 할 수 있으며, 이 경우 연구개발기관 또는 연구책임자는 해당 정보를 공개하여야 한다. 다만, 타 학생연구자의 지출 내역 등 개인정보사항은 공개하지 아니한다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "24",
+          "evidence_id": "EV-B3EF6EDB14A912CFDD62",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=5"
+        },
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "18",
+          "evidence_id": "EV-12550A7051513616568C",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 48,
+      "doc": "10673",
+      "article": "25",
+      "q": "연구참여확약 조건을 어겼을 때 학생이 공식적으로 고충을 전달할 창구가 있나요?",
+      "required": [
+        "고충",
+        "상담창구"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "산학협력단은 연구참여확약서의 조건 위반, 학생연구자의 권리 침해 등에 대해 학생연구자가 공식적으로 소통할 수 있는 고충·상담 창구를 운 영하여야 하며, 산학협력단이 학생연구자로부터 공식적으로 문제를 제기 받은 경우, 비 공개 원칙이 보장되는 범위 내에서 문제가 신속히 해결되도록 노력하여야 한다.",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "25",
+          "evidence_id": "EV-CA6AB9CD82F614C2DA5A",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=5"
+        },
+        {
+          "doc_id": "10673",
+          "number": "8",
+          "evidence_id": "EV-B7BFD4DB4AA23CB489C6",
+          "page": 2,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "9",
+          "evidence_id": "EV-5A48C620891BAC09D7A7",
+          "page": 3,
+          "end_page": 3,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=3"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 49,
+      "doc": "10673",
+      "article": "26",
+      "q": "학생연구자가 시정을 요구했는데 조치가 미흡하면 어디에 재조사를 요청하나요?",
+      "required": [
+        "인권센터",
+        "감사팀",
+        "재조사"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "① 학생연구자는 연구책임자 등이 동 규정을 위반한 경우 산학협력 단 내 제반 절차에 따라 시정을 요구할 수 있다.\n② 학생연구자는 제1항에 따라 시정을 요구하였으나, 연구책임자 등의 시정이 없거나 미비할 경우 인권센터, 감사팀 등 교내 관련 부서에 재조사를 요청할 수 있다.\n③ 대학은 조사결과에 따라 학생연구자의 지도교수 변경, 연구책임자의 개인평가에 반 영, 학생연구자 정원(TO) 조정, 징계위원회 회부, 연구책임자 징계 등 필요한 조치를 신 속하게 취해야 한다. 제 5 장 학생인건비 통합관리 제도 운영 <신설 2025. 9. 26.>",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "26",
+          "evidence_id": "EV-11E602F4401AB9BDC4D5",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=5"
+        },
+        {
+          "doc_id": "10673",
+          "number": "5",
+          "evidence_id": "EV-15E9F28A16E34BA940D7",
+          "page": 2,
+          "end_page": 2,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=2"
+        },
+        {
+          "doc_id": "10673",
+          "number": "15",
+          "evidence_id": "EV-D2A4F86662AF08B55C4D",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    },
+    {
+      "id": 50,
+      "doc": "10673",
+      "article": "27",
+      "q": "학생인건비 통합관리계정은 기관 단위로만 설정하나요?",
+      "required": [
+        "연구책임자단위로병행"
+      ],
+      "group": "added",
+      "status": "EXCERPT",
+      "answer": "학생인건비통합관리계정은 연구개발기관(산학협력단) 단위와 연구책임자 단위로 병행하여 설정하고 학생인건비를 적립 및 관리하여야 한다. <신설 2025. 9. 26.>",
+      "citations": [
+        {
+          "doc_id": "10673",
+          "number": "27",
+          "evidence_id": "EV-1BFD7734599CDEEF7484",
+          "page": 5,
+          "end_page": 5,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=5"
+        },
+        {
+          "doc_id": "10673",
+          "number": "17",
+          "evidence_id": "EV-7049EA2C773534A402AE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        },
+        {
+          "doc_id": "10673",
+          "number": "14",
+          "evidence_id": "EV-DF6FA64A42249583D2CE",
+          "page": 4,
+          "end_page": 4,
+          "sha256": "98edb04844607cd19f393b5595919bc86bff3edb94d4e49e9a9f6bf489e5e1ba",
+          "official_url": "https://iacf.cau.ac.kr/bbs/file/downloadRule/10673#page=4"
+        }
+      ],
+      "hit1": true,
+      "missing": [],
+      "answer_pass": true
+    }
+  ]
+}

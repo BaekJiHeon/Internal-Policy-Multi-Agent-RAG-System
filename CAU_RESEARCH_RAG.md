@@ -60,6 +60,8 @@ cau-rag serve --crew
 
 ## 검증 재현
 
+답변 누락 개선본은 긴 조항 전체와 등록된 준용 근거를 함께 제시한다. 업데이트 후 `cau-rag sync`로 색인을 다시 구성한다. 기본 CLI의 알려진 50문항 필수 내용 충족은 42건에서 50건으로 개선됐고, 별도로 작성한 질문 10건에서는 6건이 통과했다. [문항별 출력과 재현 방법](Archive/internal_policy_rag_crewai/evaluation/README.md)
+
 색인 후 실행 프로젝트 폴더에서 아래 명령을 실행한다.
 
 ```bash

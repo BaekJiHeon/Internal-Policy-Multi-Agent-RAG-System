@@ -22,6 +22,16 @@ STOP = set(
 )
 # Everyday laboratory vocabulary and the terms used in the official documents.
 CONCEPTS = (
+    (("실험일지", "실험노트", "연구노트"), "연구노트"),
+    (("틀리게", "지우고", "정정"), "수정 작성방법"),
+    (("완료사진", "완료 사진", "관계서류", "발주", "인수 전"), "검수 절차 증빙자료 통합연구관리시스템"),
+    (("누구 재산", "소유권", "기자재 귀속", "누구 소유"), "결과물 부산물 귀속"),
+    (("사적인 일", "사적 업무", "개인 심부름"), "업무범위 제한 사적 업무 동원"),
+    (("시정을 요구할", "거부할", "거절"), "부당업무 거부권 시정 요구"),
+    (("다른 학생", "타 학생", "개인정보", "정보 공개"), "재정운영 정보 공개 개인정보"),
+    (("연구계약", "계약을 맺"), "연구계약 명의"),
+    (("과제비", "송금 전", "예산을 배정"), "연구비 선배정"),
+    (("월급", "랩 공용"), "학생연구자 인건비"),
     (("실험노트", "연구노트", "랩노트", "실험기록장"), "연구노트"),
     (("보존", "보관", "보관기간", "몇년", "몇 년", "얼마나 오래"), "보관 보존기간"),
     (("원본", "가져가", "가져갈", "소유", "누구것", "누구 것"), "원본 소유"),
@@ -118,8 +128,11 @@ class ResearchSearch(PolicySearchEngine):
                 "근거 목록과 색인이 다릅니다. cau-rag sync --force로 재생성해 주세요."
             )
         self.bags, self.headings, self.bodies = {}, {}, {}
+        self.article_chunks = {}
         df = Counter()
         for c in self.chunks:
+            loc = self.locations[c.chunk_id]
+            self.article_chunks.setdefault((loc["doc_id"], loc["number"]), []).append(c)
             title = c.article.partition("(")[2].rstrip(")")
             bag = features(c.content)
             bag.update({t: 5 * v for t, v in features(title).items()})
@@ -132,6 +145,8 @@ class ResearchSearch(PolicySearchEngine):
         self.idf = {t: math.log1p((count - n + 0.5) / (n + 0.5)) for t, n in df.items()}
         self.lengths = {k: sum(b.values()) for k, b in self.bags.items()}
         self.average = sum(self.lengths.values()) / count
+        for siblings in self.article_chunks.values():
+            siblings.sort(key=lambda c: self.locations[c.chunk_id]["part"])
 
     def normalize_document_types(self, requested):
         if not requested:
@@ -242,3 +257,18 @@ class ResearchSearch(PolicySearchEngine):
             "application_note": doc.get("application_note", ""),
             "text": c.content,
         }
+
+    def article_citations(self, evidence_id):
+        """Return every source chunk of a matched article in PDF order."""
+        citation = self.citation(evidence_id)
+        siblings = self.article_chunks[(citation["doc_id"], citation["number"])]
+        return [self.citation(self.evidence_id_for(chunk)) for chunk in siblings]
+
+    def referenced_citations(self, citation):
+        result = []
+        source = [citation["doc_id"], citation["number"]]
+        for reference in CATALOG.get("references", []):
+            if reference["from"] == source:
+                for chunk in self.article_chunks.get(tuple(reference["to"]), []):
+                    result.append(self.citation(self.evidence_id_for(chunk)))
+        return result
